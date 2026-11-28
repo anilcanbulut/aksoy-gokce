@@ -125,6 +125,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .m-a .sec-head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:46px}
 .m-a .sec-head > p{margin:0;color:var(--muted)}
 .m-a .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(min-width:961px){.m-a .cards>.card:last-child:nth-child(3n+1){grid-column:2}}
 .m-a .card{position:relative;display:flex;flex-direction:column;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:6px;padding:34px 30px 30px;transition:border-color .25s,box-shadow .25s,transform .25s}
 .m-a .card .ic{width:58px;height:58px;font-size:27px}
 .m-a .card .ic .i{stroke-width:2.6}
@@ -304,7 +305,7 @@ button,input,select,textarea{font:inherit;color:inherit}
           <label>Adınız Soyadınız<input name="name" type="text" autocomplete="name"></label>
           <label>Telefon<input name="phone" type="tel" autocomplete="tel"></label>
           <label>E-posta<input name="email" type="email" autocomplete="email"></label>
-          <label>Konu<select name="topic"><option>Seçiniz</option><option>Gayrimenkul ve Kira</option><option>Ticaret Hukuku</option><option>İş Hukuku</option><option>Ceza Hukuku</option><option>İdare Hukuku</option><option>Aile ve Boşanma</option><option>Diğer</option></select></label>
+          <label>Konu<select name="topic"><option>Seçiniz</option><option>Gayrimenkul ve Kira</option><option>Ticaret Hukuku</option><option>İş Hukuku</option><option>Ceza Hukuku</option><option>İdare Hukuku</option><option>Aile ve Boşanma</option><option>Yabancılar Hukuku</option><option>Vergi Hukuku</option><option>İcra Hukuku</option><option>Sigorta Hukuku</option><option>Diğer</option></select></label>
         </div>
         <label>Mesajınız (isteğe bağlı)<textarea name="message" rows="2"></textarea></label>
         <label class="chk"><input name="kvkk" type="checkbox"><span><a href="#a-contact">KVKK Aydınlatma Metni</a>’ni okudum.</span></label>
@@ -327,6 +328,10 @@ button,input,select,textarea{font:inherit;color:inherit}
         <a class="card" href="#a-top"><span class="ic"><svg class="i"><use href="#i-shield"/></svg></span><h3>Ceza Hukuku</h3><p>Soruşturma ve kovuşturma süreçlerinde müdafilik ve vekillik.</p><span class="go">Randevu talep et <svg class="i"><use href="#i-arrow"/></svg></span></a>
         <a class="card" href="#a-top"><span class="ic"><svg class="i"><use href="#i-columns"/></svg></span><h3>İdare Hukuku</h3><p>İdari işlemlere karşı iptal ve tam yargı davaları.</p><span class="go">Randevu talep et <svg class="i"><use href="#i-arrow"/></svg></span></a>
         <a class="card" href="#a-top"><span class="ic"><svg class="i"><use href="#i-family"/></svg></span><h3>Aile Hukuku</h3><p>Boşanma, velayet, nafaka ve mal rejimi.</p><span class="go">Randevu talep et <svg class="i"><use href="#i-arrow"/></svg></span></a>
+        <a class="card" href="#a-top"><span class="ic"><svg class="i"><use href="#i-user"/></svg></span><h3>Yabancılar Hukuku</h3><p>İkamet ve çalışma izinleri, vatandaşlık başvuruları ve sınır dışı işlemleri.</p><span class="go">Randevu talep et <svg class="i"><use href="#i-arrow"/></svg></span></a>
+        <a class="card" href="#a-top"><span class="ic"><svg class="i"><use href="#i-doc"/></svg></span><h3>Vergi Hukuku</h3><p>Vergi tarhiyatı ve cezalarına itiraz, uzlaşma ve vergi davaları.</p><span class="go">Randevu talep et <svg class="i"><use href="#i-arrow"/></svg></span></a>
+        <a class="card" href="#a-top"><span class="ic"><svg class="i"><use href="#i-scale"/></svg></span><h3>İcra Hukuku</h3><p>Alacak takibi, icra ve iflas işlemleri, itiraz ve tasarrufun iptali davaları.</p><span class="go">Randevu talep et <svg class="i"><use href="#i-arrow"/></svg></span></a>
+        <a class="card" href="#a-top"><span class="ic"><svg class="i"><use href="#i-check"/></svg></span><h3>Sigorta Hukuku</h3><p>Trafik kazası tazminatları, hasar ve sigorta tahkim uyuşmazlıkları.</p><span class="go">Randevu talep et <svg class="i"><use href="#i-arrow"/></svg></span></a>
       </div>
     </div>
   </section>
@@ -409,7 +414,7 @@ button,input,select,textarea{font:inherit;color:inherit}
           <span class="lg lg-lockup on-dark" role="img" aria-label="Aksoy &amp; Gökçe Hukuk ve Danışmanlık Bürosu"></span>
           <p style="margin:0">Bireysel ve kurumsal müvekkillerimize dava takibi ve hukuki danışmanlık hizmeti.</p>
         </div>
-        <div><h4>Çalışma Alanları</h4><ul><li><a href="#a-areas">Gayrimenkul ve Kira</a></li><li><a href="#a-areas">Ticaret Hukuku</a></li><li><a href="#a-areas">İş Hukuku</a></li><li><a href="#a-areas">Ceza Hukuku</a></li><li><a href="#a-areas">İdare Hukuku</a></li><li><a href="#a-areas">Aile Hukuku</a></li></ul></div>
+        <div><h4>Çalışma Alanları</h4><ul><li><a href="#a-areas">Gayrimenkul ve Kira</a></li><li><a href="#a-areas">Ticaret Hukuku</a></li><li><a href="#a-areas">İş Hukuku</a></li><li><a href="#a-areas">Ceza Hukuku</a></li><li><a href="#a-areas">İdare Hukuku</a></li><li><a href="#a-areas">Aile Hukuku</a></li><li><a href="#a-areas">Yabancılar Hukuku</a></li><li><a href="#a-areas">Vergi Hukuku</a></li><li><a href="#a-areas">İcra Hukuku</a></li><li><a href="#a-areas">Sigorta Hukuku</a></li></ul></div>
         <div><h4>Büro</h4><ul><li><a href="#a-about">Büromuz</a></li><li><a href="#a-team">Avukatlarımız</a></li><li><a href="#a-articles">Yayınlar</a></li><li><a href="#a-contact">KVKK Aydınlatma Metni</a></li></ul></div>
         <div><h4>İletişim</h4><ul class="ci">
           <li><span class="ic"><svg class="i"><use href="#i-pin"/></svg></span><span>Anadolu Mah. Yıldırım Beyazıt Cad.<br>No:20 K:2 D:2, Arnavutköy / İstanbul<br><a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=Anadolu+Mah.+Y%C4%B1ld%C4%B1r%C4%B1m+Beyaz%C4%B1t+Cad.+No%3A20+Arnavutk%C3%B6y+%C4%B0stanbul" target="_blank" rel="noopener">Yol tarifi al <svg class="i"><use href="#i-arrow"/></svg></a></span></li>
