@@ -2,6 +2,9 @@
 
 Website of Aksoy & Gökçe Hukuk ve Danışmanlık Bürosu. The site lives in `public/`.
 
+- Pages: `index.html` (ana sayfa), `buromuz.html`, `calisma-alanlari.html`, `avukatlarimiz.html`, `yayinlar.html`, `iletisim.html`. Links use clean URLs (`/buromuz`), which Cloudflare serves from the `.html` files.
+- Shared styles and scripts: `public/assets/site.css`, `public/assets/site.js`. Header, footer and icon sprite are repeated in each page — update all pages when changing them.
+
 ## Deploy
 
 Cloudflare deploys the `main` branch automatically. Always commit and push site changes directly to `main`.
