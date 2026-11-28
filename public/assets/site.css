@@ -281,3 +281,24 @@ button,input,select,textarea{font:inherit;color:inherit}
   .m-a .hacts .btn{flex:1 1 auto}
   .m-a .map iframe{height:320px}
 }
+
+/* ===== KVKK / yasal metin ===== */
+.m-a .legal .wrap{display:grid;grid-template-columns:260px 1fr;gap:64px;align-items:start}
+.m-a .toc{position:sticky;top:110px;border:1px solid var(--line);border-radius:6px;padding:22px 24px;background:var(--ivory)}
+.m-a .toc p{font:600 12.5px/1 Cinzel,serif;letter-spacing:.12em;color:var(--gold-d);margin:0 0 14px}
+.m-a .toc ol{margin:0;padding-left:20px;display:grid;gap:8px;font-size:14.5px;line-height:1.4}
+.m-a .toc a:hover{color:var(--gold-d)}
+.m-a .doc{max-width:760px;color:#3d362f}
+.m-a .doc h2{font-size:clamp(28px,3vw,34px);margin:44px 0 14px;scroll-margin-top:110px}
+.m-a .doc p{margin:0 0 16px}
+.m-a .doc ul{margin:0 0 16px;padding-left:22px}
+.m-a .doc li{margin-bottom:6px}
+.m-a .doc li::marker{color:var(--gold)}
+.m-a .doc ul.kv{list-style:none;padding:18px 22px;border-left:3px solid var(--gold);background:var(--ivory)}
+.m-a .doc .kv li{display:flex;gap:14px}
+.m-a .doc .kv b{flex:none;width:72px}
+.m-a .doc a{text-decoration:underline;text-decoration-color:var(--gold)}
+.m-a .doc .upd{margin-top:36px;font-size:14px;color:var(--muted)}
+.m-a .fbot a:hover{color:#fff}
+@media(max-width:960px){.m-a .legal .wrap{grid-template-columns:1fr;gap:36px}.m-a .toc{position:static}}
+@media(max-width:640px){.m-a .doc .kv li{flex-direction:column;gap:2px}}
