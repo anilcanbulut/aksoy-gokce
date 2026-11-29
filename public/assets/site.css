@@ -304,3 +304,5 @@ button,input,select,textarea{font:inherit;color:inherit}
 @media(max-width:640px){.m-a .doc .kv li{flex-direction:column;gap:2px}}
 .m-a a[href^="mailto:"]{overflow-wrap:break-word}
 .m-a .ci li > a,.m-a .cinfo li > div,.m-a .doc .kv span{min-width:0}
+a.ic{transition:transform .2s,box-shadow .2s}
+a.ic:hover{transform:scale(1.08);box-shadow:0 6px 16px rgba(184,145,58,.4)}
