@@ -302,3 +302,5 @@ button,input,select,textarea{font:inherit;color:inherit}
 .m-a .fbot a:hover{color:#fff}
 @media(max-width:960px){.m-a .legal .wrap{grid-template-columns:1fr;gap:36px}.m-a .toc{position:static}}
 @media(max-width:640px){.m-a .doc .kv li{flex-direction:column;gap:2px}}
+.m-a a[href^="mailto:"]{overflow-wrap:break-word}
+.m-a .ci li > a,.m-a .cinfo li > div,.m-a .doc .kv span{min-width:0}
