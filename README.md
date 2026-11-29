@@ -4,6 +4,8 @@ Sade bir çok sayfalı HTML sitesi. Derleme veya kurulum gerektirmez.
 
 Alan adı: **aksoygokceavukatlık.com.tr** (teknik yazımı `xn--aksoygokceavukatlk-u0c.com.tr`). Cloudflare panelinde Workers projesine özel alan adı olarak bağlanır.
 
+İkinci alan adı: **aksoygokceavukatlik.com.tr** ("i" ile yazım). Aynı siteyi açar veya ana alan adına yönlendirilir; sayfalardaki `canonical` etiketi ana alan adını gösterdiği için Google iki adresi tek site sayar.
+
 - `public/*.html`: sayfalar (ana sayfa, büromuz, çalışma alanları, avukatlarımız, yayınlar, iletişim, KVKK)
 - `public/assets/site.css`, `public/assets/site.js`: ortak tasarım ve form kodu
 - `public/assets/`: logo, sekme ikonu ve paylaşım görseli
