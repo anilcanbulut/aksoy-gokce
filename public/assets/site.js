@@ -55,7 +55,7 @@
       fetch('https://api.web3forms.com/submit', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify({ access_key: FORM_KEY, subject: 'Web sitesi randevu talebi: ' + v('name'), from_name: 'aksoygokce.av.tr',
+        body: JSON.stringify({ access_key: FORM_KEY, subject: 'Web sitesi randevu talebi: ' + v('name'), from_name: 'aksoygokceavukatlık.com.tr',
           'Ad Soyad': v('name'), 'Telefon': v('phone'), 'E-posta': v('email'), 'Konu': topic, 'Mesaj': v('message') })
       }).then(function(r){ return r.json(); }).then(function(d){
         if (!d.success) throw 0;
