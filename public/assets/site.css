@@ -58,8 +58,8 @@ button,input,select,textarea{font:inherit;color:inherit}
 .m-a .hdr .wrap{display:flex;align-items:center;gap:28px;height:84px}
 .m-a .logo .lg-emblem{height:52px}
 .m-a .logo .lg-word{height:34px}
-.m-a nav{margin-left:auto;display:flex;gap:26px}
-.m-a nav a{font:600 13px/1 Cinzel,serif;letter-spacing:.08em;padding:8px 0;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+.m-a nav{margin-left:auto;display:flex;gap:20px}
+.m-a nav a{white-space:nowrap;font:600 13px/1 Cinzel,serif;letter-spacing:.08em;padding:8px 0;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
 .m-a nav a:hover{color:var(--gold-d);border-color:var(--gold)}
 .m-a .hdr-phone{display:flex;align-items:center;gap:10px;font:700 15px/1 Manrope,sans-serif;white-space:nowrap}
 .m-a .burger{color:var(--ink)}
