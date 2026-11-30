@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xn--aksoygokceavukatlk-u0c.com.tr/sitemap.xml

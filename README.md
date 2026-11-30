@@ -15,4 +15,4 @@ Alan adı: **aksoygokceavukatlık.com.tr** (teknik yazımı `xn--aksoygokceavuka
 
 - **Telefon / WhatsApp:** tüm `public/*.html` dosyalarında `905388396054` ve `0538 839 60 54` geçen yerler.
 - **E-posta ile form gönderimi:** [web3forms.com](https://web3forms.com) üzerinden alınan anahtar `public/assets/site.js` içindeki `var FORM_KEY = '';` satırına yazılınca "E-posta ile Gönder" düğmesi görünür.
-- **Yayına alma:** `<meta name="robots" content="noindex">` satırı tüm sayfalardan silinince site Google'da görünür olur.
+- **Google:** Site arama motorlarına açıktır. `public/sitemap.xml` sayfa listesini, `public/robots.txt` tarama iznini, ana sayfadaki `application/ld+json` bloğu büro bilgilerini (adres, telefon, saatler) Google'a bildirir. Yeni sayfa eklenince `sitemap.xml`'e de eklenmeli.
