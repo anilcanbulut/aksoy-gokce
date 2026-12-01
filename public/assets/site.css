@@ -306,3 +306,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .m-a .ci li > a,.m-a .cinfo li > div,.m-a .doc .kv span{min-width:0}
 a.ic{transition:transform .2s,box-shadow .2s}
 a.ic:hover{transform:scale(1.08);box-shadow:0 6px 16px rgba(184,145,58,.4)}
+
+/* ===== makale ===== */
+.m-a .ameta{margin:18px 0 0;font:600 12.5px/1 Cinzel,serif;letter-spacing:.1em;color:var(--gold-d)}
+@media(min-width:961px){.m-a .posts>.post.feat:first-child{grid-column:1/-1}}
